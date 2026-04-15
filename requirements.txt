@@ -1,0 +1,29 @@
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+scipy
+
+# Deep Learning
+tensorflow
+torch
+torchvision
+
+# Model Evaluation & Utilities
+xgboost
+lightgbm
+joblib
+
+# Data Handling
+openpyxl
+
+# Visualization (advanced)
+plotly
+
+# Notebook support
+jupyter
+ipykernel
+
+# Optional (for experiments)
+tqdm
